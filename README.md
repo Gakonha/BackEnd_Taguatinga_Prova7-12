@@ -1,4 +1,3 @@
-# BackEnd_Taguatinga_Prova7-12
 # API REST da Biblioteca
 
 Projeto desenvolvido por Antonio Medeiros.
@@ -52,4 +51,3 @@ Variável opcional:
 ```text
 JWT_SECRET=sua-chave-secreta
 ```
-
